@@ -1,0 +1,3 @@
+﻿  Osoba.cpp
+C:\Users\wikto\Desktop\Projekt\Projekt\Osoba.cpp(17,20): warning C4267: "return": konwersja z "size_t" do "int", możliwa utrata danych
+  Projekt.vcxproj -> C:\Users\wikto\Desktop\Projekt\x64\Debug\Projekt.exe
